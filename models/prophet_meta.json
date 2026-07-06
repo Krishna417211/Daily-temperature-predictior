@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-07-06T19:46:02.595415+00:00",
+  "n_rows": 3650,
+  "train_start": "1981-01-01",
+  "train_end": "1990-12-31",
+  "metrics": {
+    "holdout_rmse": 2.5091,
+    "split_date": "1990-01-01"
+  }
+}
